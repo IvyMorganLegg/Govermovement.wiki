@@ -1,4 +1,4 @@
-This app was made by Lit Production (https://litproductions.us/)
+This app was made by Lit Productions (https://litproductions.us/)
 
 A video summary of this app! https://youtu.be/szrmrUk8XEQ
 
