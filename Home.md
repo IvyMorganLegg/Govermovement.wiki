@@ -4,5 +4,5 @@ A video summary of this app! https://youtu.be/szrmrUk8XEQ
 
 Download this app for FREE on the Google Play store! https://play.google.com/store/apps/details?id=litproduction.comforttechnology&hl=en
 
-![Screenshot]([[/images/Screenshot_20180419-180641.png]])
+![Screenshot1]([[/images/Screenshot_20180419-180641.png]])
 
